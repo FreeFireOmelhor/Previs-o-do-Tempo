@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Previsão do Tempo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌤️ Previsão do Tempo</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Digite o nome da cidade">
+      <button onclick="searchCity()">Buscar</button>
+      <button onclick="getLocationWeather()">📍 Meu Local Atual</button>
+    </div>
+
+    <div id="history" class="history"></div>
+
+    <div id="weather" class="weather-card"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
